@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 [project]
 name = "risk-assessment-ai-mcp"
-version = "1.0.10"
+version = "1.0.11"
 readme = "README.md"
 description = "MCP server for risk assessment ai. Features assess risk, create risk register, add risk. From MEOK AI Labs."
 license = {file = "LICENSE"}
@@ -25,4 +25,5 @@ packages = ["."]
 only-include = ["server.py", "auth_middleware.py"]
 
 [project.scripts]
+risk-assessment-ai-mcp = "server:main"
 risk_assessment_ai_mcp = "server:main"
